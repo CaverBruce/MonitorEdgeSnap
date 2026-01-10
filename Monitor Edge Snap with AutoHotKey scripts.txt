@@ -1,0 +1,4 @@
+﻿Monitor Edge Snap with AutoHotKey scripts.txt
+
+https://superuser.com/questions/285356/possible-to-snap-top-bottom-instead-of-just-left-right-in-windows-7
+https://www.autohotkey.com/
